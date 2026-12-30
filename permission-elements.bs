@@ -635,7 +635,7 @@ A permission element is expected to render with the following styles:
 permission, geolocation {
   opacity: 1.0;
   line-height: normal !important;
-  whitespace: nowrap !important;
+  white-space: nowrap !important;
   user-select: none !important;
   appearance: auto !important;
   box-sizing: content-box !important;
@@ -660,7 +660,7 @@ permission {
   outline-offset: clamp(0, computed, none); /* No negative outline-offsets. */
   font-weight: clamp(200, computed, none);  /* No font-weights below 200. */
   word-spacing: clamp(0, computed, 0.5em);  /* Word-spacing between 0..0.5em */
-  letter-spacing: clamp(-0.05em, commputed, 0.2em);  /* Letter spacing between -0.05..0.2em */
+  letter-spacing: clamp(-0.05em, computed, 0.2em);  /* Letter spacing between -0.05..0.2em */
 
   min-height: clamp(1em, computed, none);
   max-height: clamp(none, computed, 3em);
