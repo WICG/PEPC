@@ -1169,8 +1169,8 @@ The <dfn element-attr for=geolocation>autolocate</dfn> attribute determines
 whether the <{geolocation}> element should start locating immediately (if
 permission has already been granted).
 
-The <dfn element-attr for=geolocation>watch</dfn> attribute determine whether
-the <{geolocation}> element report the location once or continously.
+The <dfn element-attr for=geolocation>watch</dfn> attribute determines whether
+the <{geolocation}> element reports the location once or continuously.
 
 <pre class=idl>
 [Exposed=Window]
