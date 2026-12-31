@@ -947,7 +947,7 @@ To <dfn>parse a type string</dfn> a given string |type|:
 
 1. Let |list| be the result of parsing |type| as a string of
     [=powerful feature=] names, seperated by whitespace.
-1. If any errors occured, return None.
+1. If any errors occurred, return None.
 1. Check if the set of [=powerful features=] is supported for the
     {{HTMLPermissionElement}} by the [=user agent=]. If not, return None.
 1. Return |list|.
