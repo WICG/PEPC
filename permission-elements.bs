@@ -583,9 +583,9 @@ is running on.
 
 Very non-normative examples might be:
 
-* `<permission lang="de" types="geolocation">`: "Standort verwenden".
-* `<permission types="microphone">` (in an English language page): "Use microphone. &#x1f3a4;".
-* Upon activiating `<permission types="microphone">`, when the corresponding
+* `<permission lang="de" type="geolocation">`: "Standort verwenden".
+* `<permission type="microphone">` (in an English language page): "Use microphone. &#x1f3a4;".
+* Upon activating `<permission type="microphone">`, when the corresponding
     [=permission state=] is {{PermissionState/denied}}, modify the text to
     "Continue blocking".
 
@@ -907,7 +907,7 @@ pepc.type;  // "". Reflects the internal state, which has not changed.
 
 ```
 
-<div algorithm="HTMLPermissionElement/types getter">
+<div algorithm="HTMLPermissionElement/type getter">
 The HTMLPermissionElement's {{HTMLPermissionElement/type}} getter steps are:
 
 1. If {{[[Features]]}} is null: Return `""`.
@@ -916,7 +916,7 @@ The HTMLPermissionElement's {{HTMLPermissionElement/type}} getter steps are:
 
 </div>
 
-<div algorithm="HTMLPermissionElement/types setter">
+<div algorithm="HTMLPermissionElement/type setter">
 The HTMLPermissionElement's {{HTMLPermissionElement/type}} setter steps are:
 
 1. If {{[[Features]]}} is not null: Return.
