@@ -646,8 +646,8 @@ permission, geolocation {
 </pre>
 
 ### Additional User-Agent Defined Style Bounds ### {#style-style-bounds}
-Permission elements define several bounds on styles. For example, we want
-the font size are constraints on the  The style bounds are explained below.
+Permission elements define several bounds on styles. The style bounds are
+explained below.
 
 For notational convenience, we imagine that the [=computed value=] of an element
 could be accessed in CSS rules with <code>computed</code>, just like the
