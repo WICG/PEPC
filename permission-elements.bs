@@ -801,7 +801,7 @@ Note: The <{permission}> element is the original proposed in-page permission
   element, which can work with any [=powerful feature=] or feature combinations.
   While we do not wish to preempt future standards discussion, we presently
   expect that this element will be removed in favour of the more specific
-  elements detailled in the following chapters.
+  elements detailed in the following chapters.
 
 The <{permission}> element can request arbitrary [=powerful features=].
 
@@ -835,10 +835,10 @@ The <{permission}> element's content, if any, are its [=fallback content=].
 
 The <dfn element-attr for=permission>type</dfn> attribute controls the behavior
 of the
-<{permission}> element when it is activated. Is is an [=enumerated attribute=],
+<{permission}> element when it is activated. It is an [=enumerated attribute=],
 whose values are the [=powerful feature/names=] of [=powerful features=]. It
 has neither a
-[=missing value default=] state nor a [=invalid value default=] state.
+[=missing value default=] state nor an [=invalid value default=] state.
 
 The <dfn element-attr for=permission>lang</dfn> attribute is the same as the
 global <a element-attr for=html-global>lang</a> attribute. It is
@@ -912,7 +912,7 @@ The HTMLPermissionElement's {{HTMLPermissionElement/type}} getter steps are:
 
 1. If {{[[Features]]}} is null: Return `""`.
 1. Return a string, containing the concatenation of all [=powerful feature=]
-    names in {{[[Features]]}}, seperated by " ".
+    names in {{[[Features]]}}, separated by " ".
 
 </div>
 
