@@ -1149,7 +1149,7 @@ The HTML <{geolocation}> element can request access to
   <dd>[=Global attributes=].</dd>
   <dd>[=Permission elements attributes=].</dd>
   <dd><{geolocation/autolocate}> — Whether to locate right away (if permission has already been granted).</dd>
-  <dd><{geolocation/watch}> — Wether to read the position once, or watch it continously.</dd>
+  <dd><{geolocation/watch}> — Whether to read the position once, or watch it continuously.</dd>
  <dt>[=Accessibility considerations=]:</dt>
   <dd></dd>
  <dt>[=DOM interface=]:</dt>
@@ -1210,11 +1210,11 @@ When the event is
 dispatched, the location, or information about a failure to retrieve the
 location, are available in the {{HTMLGeolocationElement/position}} or the
 {{HTMLGeolocationElement/error}} attributes. Depending on the
-{{HTMLGeolocationElement/watch}} element this happens once (if absent or false),
-or continously (if true).
+{{HTMLGeolocationElement/watch}} attribute, this happens once (if absent or false),
+or continuously (if true).
 
 {{HTMLGeolocationElement}} wants to mirror the {{Geolocation}} interface.
-There is a direct correspondance:
+There is a direct correspondence:
 
 <pre class=simpledef>
 position: Result of {{PositionCallback}}.
